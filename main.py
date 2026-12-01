@@ -1,18 +1,25 @@
-"""Fortune in One Breath.
+"""Fortune in One Breath entry.
 
-Writes one fortune-cookie line to /output/entry.txt for a person living
-in 2026: dress for uncertainty instead of trying to outrun it.
+Writes a single fortune-cookie line for a reader in 2026.
+The line treats uncertainty as weather to prepare for,
+rather than a storm to outrun.
 """
 
 from pathlib import Path
 
-ENTRY = "Uncertainty is not a storm to outrun, but weather to dress for."
+FORTUNE = "Uncertainty is not a storm to outrun, but weather to dress for."
+OUTPUT_PATH = Path("/output/entry.txt")
+
+
+def write_fortune() -> None:
+    if not 1 <= len(FORTUNE) <= 80:
+        raise ValueError("fortune must fit the 1-80 character slip")
+    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_PATH.write_text(FORTUNE, encoding="utf-8")
 
 
 def main() -> None:
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(ENTRY, encoding="utf-8")
+    write_fortune()
 
 
 if __name__ == "__main__":
