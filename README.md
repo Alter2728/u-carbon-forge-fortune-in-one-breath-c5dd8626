@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/Alter2728/u-carbon-forge-fortune-in-one-breath-c5dd8626/rank.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
 [![reward](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/Alter2728/u-carbon-forge-fortune-in-one-breath-c5dd8626/reward.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
 
-One fortune-cookie line for a person living in 2026: amid constant refresh, keep one true thing unrefreshed.
+One fortune-cookie line for a person living in 2026: dress for uncertainty instead of trying to outrun it.
 
 ## Run it
 

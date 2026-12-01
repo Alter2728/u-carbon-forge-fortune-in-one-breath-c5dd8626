@@ -1,12 +1,12 @@
 """Fortune in One Breath.
 
 Writes one fortune-cookie line to /output/entry.txt for a person living
-in 2026: amid constant refresh, keep one true thing unrefreshed.
+in 2026: dress for uncertainty instead of trying to outrun it.
 """
 
 from pathlib import Path
 
-ENTRY = "When everything refreshes, keep one true thing unrefreshed."
+ENTRY = "Uncertainty is not a storm to outrun, but weather to dress for."
 
 
 def main() -> None:
